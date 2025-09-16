@@ -1,3 +1,61 @@
+## KMRL DocFlow
+
+An aesthetic Next.js (App Router) prototype for an intelligent document automation platform serving Kochi Metro Rail Limited. It demonstrates how multi-channel document inflow (emails, PDFs, scans, Maximo exports, WhatsApp shares) can be transformed into role-aligned, traceable summaries with a modern UI.
+
+### Stack
+- Next.js 15 (App Router, TypeScript, Turbopack)
+- Tailwind CSS v4 (custom design tokens via CSS variables)
+- Framer Motion (micro animations)
+- Lucide Icons
+- next-themes (dark / light / system)
+- class-variance-authority + tailwind-merge (component variants)
+
+### Features Implemented
+- Responsive layout with glassy aesthetic + brand gradient accents
+- Themed components (Button, Card, Navbar, Footer)
+- Landing page with hero, problem snapshot, pipeline preview & CTA
+- Problem deep-dive (grid + timeline)
+- Solution architecture (stages + layered capability sections)
+- Benefits (KPIs + strategic value pillars)
+- About (mission, principles, scope & expansion)
+- Contact (prototype form, non-persistent)
+- Animated statistics & feature step components (extensible)
+
+### Running Locally
+Install dependencies (already installed if scaffolded here):
+```
+npm install
+```
+Start dev server:
+```
+npm run dev
+```
+Build production:
+```
+npm run build
+```
+Serve production build:
+```
+npm start
+```
+
+### Project Structure (key paths)
+```
+src/app/            # Route segments (App Router)
+src/components/     # Reusable UI & animation helpers
+src/app/(pages)     # page.tsx files for each route
+```
+
+### Customization
+Brand colors & radii: edit CSS variables in `src/app/globals.css`.
+
+Add new section: create a folder under `src/app/<route>/page.tsx`.
+
+### Notes
+This is a static front-end prototype (no backend, no persistence). Form submissions are mocked. Any production deployment would require authentication, RBAC, secure ingest endpoints, audit logging, and data governance controls.
+
+### License
+Prototype – no explicit license supplied. Add one if distributing.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
